@@ -546,6 +546,18 @@ copiar, modificar e até vender, mantendo o aviso de direitos autorais.
 O Seu Jeito é gratuito, aberto e sem mensalidade. Se ele te ajudou e você
 quiser doar qualquer valor, obrigado de coração:
 
-> **[PREENCHER: link de doação ou chave Pix do autor]**
+Aponte a câmera do seu banco para o QR Code Pix:
+
+![QR Code Pix para doar ao Rafael, criador do Seu Jeito](docs/doacao-pix.png)
+
+Ou copie e cole este código Pix no app do seu banco:
+
+```text
+00020126940014br.gov.bcb.pix0119r80671315@gmail.com0249Voce_esta_doando_para_Rafael_criador_do_Seu_Jeito5204000053039865802BR5923RAFAEL_DA_ROCHA_MARTINS6005BETIM62150511SeuJeitoGit63048BC7
+```
+
+Obrigado de coração a quem doar — e obrigado também a quem só usar,
+compartilhar e contar a própria história com ele. Quem sabe aparece uma
+alma boa.
 
 Quem não puder doar, usa do mesmo jeito — sem versão paga escondida.
