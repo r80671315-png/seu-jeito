@@ -1,0 +1,40 @@
+# Segredos e configuracao pessoal: nunca vao para o Git
+chaves.json
+config.json
+creditos-base.json
+.env
+
+# Midia, projetos e trabalho da pessoa
+fotos/*
+!fotos/.gitkeep
+clipes/*
+!clipes/.gitkeep
+musicas/*
+!musicas/.gitkeep
+projetos/*
+!projetos/.gitkeep
+luts/*
+!luts/.gitkeep
+miniaturas/
+conferencia/
+circulos/
+tratadas/
+montados/
+perfil/
+backup/
+
+# Caches e temporarios
+__pycache__/
+*.pyc
+*.log
+
+# Instalador gerado e montagem (grande; distribuir como arquivo/release)
+Seu-Jeito-Instalador.exe
+instalador/*.exe
+
+# Estado local dos micro-neuronios e da equipe (aprendizado fica no PC da pessoa)
+neuronios*.json
+neuronios-versoes/
+despejo/
+prompts/gerados/
+*.tmp

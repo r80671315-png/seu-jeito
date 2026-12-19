@@ -1,0 +1,110 @@
+SEU JEITO — Painel de Vídeos
+============================
+
+Obrigado por instalar. É um editor de vídeos de produto com tela calma,
+feito em casa e de código aberto. Roda só no seu computador.
+
+COMO ABRIR
+----------
+Clique no atalho "Seu Jeito" na área de trabalho ou no menu Iniciar.
+Ele abre numa janela própria (Chrome ou Edge) e fica um ícone perto do
+relógio: botão direito -> "Encerrar" fecha de verdade.
+
+NÃO PRECISA DE CHAVE PARA EDITAR
+--------------------------------
+O editor abre e trabalha sem chave nenhuma. A chave de IA só é pedida
+depois, na tela, se você quiser gerar clipe ou usar o assistente:
+menu "Minha chave de IA" -> cole a SUA chave -> "Salvar neste PC".
+Ela fica guardada só no seu computador, mascarada na tela, e nunca
+sai da sua máquina. Nunca cole sua chave em chat ou site estranho.
+
+ONDE FICAM SUAS COISAS
+----------------------
+Programa:  %LOCALAPPDATA%\Programs\SeuJeito
+Seus dados: %LOCALAPPDATA%\SeuJeito
+  (projetos, fotos, clipes, músicas, prompts, sua chave)
+Desinstalar remove só o programa. Seus dados NÃO são apagados —
+se reinstalar depois, está tudo lá do mesmo jeito.
+
+O QUE JÁ VEM DENTRO (não precisa instalar nada antes)
+-----------------------------------------------------
+- Python embutido (com Pillow e NumPy) — licença em LICENCAS.
+- ffmpeg/ffprobe embutidos — é a versão GPL (com libx264, que a
+  exportação usa); licença completa e onde baixar o código-fonte
+  em LICENCAS\ffmpeg-LEIA-ME.txt.
+
+OPCIONAIS (o editor abre e edita sem eles; a tela avisa o que falta)
+--------------------------------------------------------------------
+- Tesseract OCR: ler texto de foto e legenda queimada de vídeo.
+- ImageMagick: efeitos quadro a quadro e tratamento de foto.
+- Node.js + PixVerse CLI: gerar clipe com IA pela sua conta.
+- Blender: gerar cena 3D simples.
+Sem OpenCV, "remover fundo" usa a cor das bordas e "melhorar imagem"
+usa o caminho do Pillow — funciona, só um pouco menos fino.
+
+SE O WINDOWS MOSTRAR UM AVISO AZUL (SmartScreen) — passo a passo
+-----------------------------------------------------------------
+Ao abrir o instalador, pode aparecer uma tela azul assim:
+
+    +---------------------------------------------------+
+    |  O Windows protegeu seu PC                        |
+    |                                                   |
+    |  O Microsoft Defender SmartScreen impediu a       |
+    |  inicialização de um aplicativo não reconhecido.  |
+    |                                                   |
+    |  Mais informações          [ Não executar ]       |
+    +---------------------------------------------------+
+
+Não é vírus: é o Windows dizendo "não conheço quem fez este
+programa". Acontece porque o Seu Jeito ainda não tem assinatura
+digital paga (o certificado custa dinheiro todo ano) e é código
+aberto, feito em casa. Programa grande de empresa paga essa
+assinatura; o nosso ainda não.
+
+Se você baixou o instalador do lugar certo (de quem você confia),
+faça assim, um clique de cada vez:
+
+  1. Clique em "Mais informações" (o texto pequeno, à esquerda).
+     A tela muda e aparece o nome do programa.
+  2. Clique no botão "Executar assim mesmo" que aparece.
+  3. Pronto: a instalação abre normal, em português.
+
+Se você NÃO sabe de onde o arquivo veio, não execute: apague e
+baixe de novo do lugar certo. O antivírus também pode estranhar
+na primeira vez, pelo mesmo motivo (programa novo, sem assinatura).
+
+Este mesmo passo a passo fica guardado no menu Iniciar, em
+"Seu Jeito -> Aviso do Windows (se travar)", e no arquivo
+AVISO-WINDOWS.txt, junto do programa.
+
+PRIMEIRA ABERTURA: NAVEGADOR E FONTES
+-------------------------------------
+Na primeira vez que abrir, o Seu Jeito confere duas coisas e,
+se faltar alguma, mostra um aviso claro antes de abrir — mas
+NÃO bloqueia: é só clicar OK e ele abre do mesmo jeito.
+
+- Navegador: ele abre numa janela própria do Chrome ou do Edge.
+  Se o PC não tiver nenhum dos dois, abre no navegador padrão
+  (funciona, só fica menos parecido com programa). Se quiser a
+  janela própria, instale o Chrome ou use o Edge que já vem no
+  Windows, feche e abra o Seu Jeito de novo.
+- Fontes de legenda/texto: são as que já vêm no Windows (Arial,
+  Segoe UI, Verdana, Tahoma, Calibri, Georgia, Impact...). Se
+  alguma faltar neste PC, o aviso diz quais, e o editor usa uma
+  fonte padrão no lugar — nada quebra, só muda a letra.
+
+LIMITES HONESTOS
+----------------
+- Feito e testado num PC modesto: clipes curtos vão bem; efeito
+  quadro a quadro em vídeo longo demora (o Painel avisa o tempo).
+- A prévia é aproximada; o vídeo exportado/compartilhado é a referência.
+- Fontes de legenda são as que já vêm no Windows; se faltar alguma,
+  ele avisa na primeira abertura e cai para uma fonte padrão sem
+  quebrar (ver "PRIMEIRA ABERTURA" acima).
+
+DOAÇÃO
+------
+O Seu Jeito é gratuito e aberto. Se ele te ajudar e você quiser
+doar qualquer valor, obrigado de coração:
+[PREENCHER: link de doação ou chave Pix do autor]
+Quem não puder doar, usa do mesmo jeito — sem versão paga escondida.

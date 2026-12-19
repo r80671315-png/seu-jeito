@@ -1,0 +1,67 @@
+SEU JEITO — Se o Windows mostrar o aviso azul (SmartScreen)
+============================================================
+
+Guarde este papel: ele explica o aviso que pode aparecer ao abrir
+o instalador Seu-Jeito-Instalador.exe.
+
+O QUE APARECE NA TELA
+---------------------
+Uma tela azul, mais ou menos assim:
+
+    +---------------------------------------------------+
+    |  O Windows protegeu seu PC                        |
+    |                                                   |
+    |  O Microsoft Defender SmartScreen impediu a       |
+    |  inicialização de um aplicativo não reconhecido.  |
+    |                                                   |
+    |  Mais informações          [ Não executar ]       |
+    +---------------------------------------------------+
+
+POR QUE ACONTECE
+----------------
+Não é vírus. É o Windows dizendo: "não conheço quem fez este
+programa". Isso acontece porque o Seu Jeito:
+
+- ainda NÃO tem assinatura digital paga — o certificado que
+  "apresenta" o programa ao Windows custa dinheiro todo ano,
+  e programa de empresa grande paga; o nosso, feito em casa
+  e de código aberto, ainda não;
+- é novo: pouca gente instalou, então o Windows ainda não
+  "conhece" o arquivo.
+
+O antivírus também pode estranhar na primeira vez, pelo mesmo
+motivo.
+
+O QUE FAZER (um clique de cada vez)
+-----------------------------------
+Só continue se você baixou o instalador do lugar certo, de quem
+você confia. Se não sabe de onde o arquivo veio, NÃO execute:
+apague e baixe de novo do lugar certo.
+
+  1. Clique em "Mais informações" — é o texto pequeno, do lado
+     esquerdo da tela azul. (Não clique em "Não executar".)
+  2. A tela muda: aparece o nome do programa e um botão novo.
+  3. Clique em "Executar assim mesmo".
+  4. Pronto. A instalação abre normal, em português, e não pede
+     senha de administrador.
+
+Depois de instalado, abra pelo atalho "Seu Jeito" na área de
+trabalho ou no menu Iniciar. O editor abre sem chave nenhuma;
+a chave de IA é só depois, se você quiser, na tela
+"Minha chave de IA" — e fica guardada só no seu computador.
+
+E SE TRAVAR EM OUTRA COISA?
+---------------------------
+- Navegador: o Seu Jeito abre numa janela do Chrome ou do Edge.
+  Se o PC não tiver nenhum dos dois, ele avisa na primeira
+  abertura e abre no navegador padrão mesmo assim (funciona).
+- Fontes: as letras de legenda são as do próprio Windows. Se
+  alguma faltar, ele avisa quais na primeira abertura e usa uma
+  letra padrão no lugar. Nada quebra.
+- Desinstalar não apaga seus projetos, fotos, clipes nem sua
+  chave: eles ficam guardados fora da pasta do programa.
+
+O Seu Jeito é gratuito e de código aberto. Se ele te ajudar e
+você quiser doar qualquer valor, obrigado de coração:
+[PREENCHER: link de doação ou chave Pix do autor]
+Quem não puder doar, usa do mesmo jeito — sem versão paga escondida.

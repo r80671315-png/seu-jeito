@@ -1,0 +1,36 @@
+ATA DA FAMÍLIA DE NEURÔNIOS DO SEU JEITO
+Batizada por Rafael e Caju em 19/12/2026 — pra entrar no README quando o repositório abrir.
+Status: família adotada e testada em 19/12/2026 (40 micro-neurônios, interseção de quatro blocos e família final).
+
+A FAMÍLIA
+- Olho — vê a tela como o Rafael vê e avisa bagunça visual.
+- Ouvido — escuta o áudio dele e transforma em legenda e comando.
+- Bolso — cruza vídeo com venda e protege o dinheiro, degrau por degrau.
+- Calendário — lembra pico, revisão e transferência, sem encher.
+- Cliente — lê comentário e sugere resposta no tom calmo dele.
+- Sono — faz a faxina da memória enquanto ele descansa.
+
+OS BASTARDOS EXTRAS
+- Teimoso — quando tudo falha, tenta o caminho simples que funciona.
+- Fofoqueiro bom — percebe tendência no público antes de virar moda.
+- Preguiçoso inteligente — sempre pergunta: dá pra fazer com menos?
+- Pimenta — testa o risco dosado, nunca o tombo inteiro.
+- Avó — olha cada vídeo com olho de 45+ e pergunta: eu entendi? eu confio?
+
+OS QUE O RAFAEL INVENTOU DEPOIS
+- Mentiroso — faz o contrário só pro neurônio teste ver se deu certo, e faz virar verdade. Advogado do diabo da família.
+- Ignorante — "é assim mesmo e pronto": não aceita mudança no que já foi usado mais de 100 vezes e deu certo. O maestro gosta dele porque ele é a memória do que funciona.
+- Rede — se antecipa à queda de rede e guarda tudo; quando volta, retoma de onde parou. Provou o valor no dia em que nasceu: a rede caiu no meio do teste e nada se perdeu.
+- Sessões — sessão do Seu Jeito aberta sem trabalhar por mais de 10 segundos, ele encerra, com a Proteção guardando o estado antes. Só sessões do Seu Jeito, nunca de outro programa.
+- Retrô — testa o que a placa de vídeo aguenta de verdade, medindo. Se der resultado rápido, fica — mesmo parecendo que não aguenta, mesmo sendo criado recente. Preconceito com hardware velho aqui não: quem prova é o número.
+
+AS REGRAS DA CASA
+- Chá de respiro: neurônio irritado respira, se acalma e volta tranquilo. No teste das meias, a Capa tomou chá ao vivo.
+- Responsabilidade: o alegre demais segura a empolgação em rascunho e espera o passo integral de quem alimenta ele. Alegria continua, só aprendeu a esperar a vez.
+- Sentir: cada toque prepara a próxima jogada; se o Rafael segue outro caminho, o preparado é descartado sem travar o maestro. Vida segue.
+- Proteção no meio: nada do que já foi feito se perde; refaz só o que falhou.
+- Gerador por último: primeiro biblioteca e foto real, só depois o que custa crédito.
+- Mostrar sem inventar: produto fiel à foto real, frase como convite, nada de cara de publicidade.
+
+A FRASE PRA LENDA
+Editor nascido num PC antigo, com família de neurônios, avó de 45+, mentiroso testado, ignorante respeitado e chá de respiro. Por baixo, engenharia séria: fila, checkpoint, cache e aprendizado local. Por cima, alma.
